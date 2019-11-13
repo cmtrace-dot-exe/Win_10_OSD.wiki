@@ -8,11 +8,11 @@ You'll find six "cheat sheet" shortcuts for common troubleshooting scenarios bel
 
 Don't forget to select **Merge selected lines**!
 
-Do yourself a favor and drop the plaintext version of this file in the same place you store CMTrace:
+Do yourself a favor and drop [the plaintext version of this file](https://github.com/cmtrace-dot-exe/Win_10_OSD/blob/master/cmtraceClientLogsCheatSheet.txt) in the same place you store CMTrace:
 
 ![](https://i.imgur.com/BGWCI78.png)
 
-This list is a lot more useful when it lives right next door.
+This list is a lot more useful when it lives right next door to CMTrace.
 
 Client Logs Location
 ---
